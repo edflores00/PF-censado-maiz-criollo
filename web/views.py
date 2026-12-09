@@ -1,3 +1,10 @@
-from django.shortcuts import render
+ from django.shortcuts import render
 
-# Create your views here.
+   def inicio(request):
+       return render(request, 'web/index.html')
+
+   def login(request):
+       return render(request, 'web/login.html')
+
+   def panel(request):
+       return render(request, 'web/panel.html')
